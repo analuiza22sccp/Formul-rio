@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+/* o "*" liga tudo do documento*/
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    /*eu que determino o tamanho da caixa*/
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+
+body {
+    /*display é todo elementos que vemos. flexbox ativa o display*/
+    display: flex;
+    /*cetraliza o conteudo no centro do eixo principal*/
+    justify-content: center;
+    /*alinha os itens no centro do eixo*/
+    align-items: center;
+    /*faz com que fique no centro da tela direto*/
+    min-height: 100vh;
+    /*adiciona uma imagem*/
+    background-image: url(./img/windows-11-dark-mode-abstract-background-black-background-3840x2160-8710.jpg);
+    /* "." indica o caminho direto pra pasta da imagem*/
+    /*ajusta a imagem do jeito certo*/
+    background-size: cover;
+    background-position: center;
+    
+}
+.container{
+    /*1. tamanho. 2. cor do fundo. 3. cor da borda. 4. borda redonda. 5. cor da letra. 6. da espaço entre o conteudo e a caixa. 7. é a sombra do fundo. 8. desfoca o fundo*/ 
+    width: 420px;
+    background-color: transparent; 
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color: #fff;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    backdrop-filter: blur(10px)
+}
+/*alterando o h1 dentro do container*/
+.container h1{
+    text-align: center;
+    font-size: 2em;
+}
+.caixa-botao{
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+    position: relative;
+    /*muda a posição do elemento de acordo com a mh necessidade*/
+}
+.caixa-botao input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2PX solid;
+    border-radius: 40PX;
+    outline: none;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+.caixa-botao input::placeholder{
+    color: #686767;
+}
+/*1. move os icones. 2. moveu para esquerda. 3.moveu para baixo. 4. definiu o tamanho*/
+.caixa-botao i{
+    position:  absolute;
+    right: 20px;
+    top: 25%;
+    font-size: 20px;
+}
+/*1.ativa o flexbox. 2.  */
+.lembrar-senha{
+    display: flex;
+    justify-content: space-between;
+}
+/*1. espaço do quabrado e a frase. 2. muda a cor do chekbox*/
+.lembrar-senha label input{
+    margin-right: 5px;
+    accent-color: #fff;
+}
+/*1.tira a barrinha de baixo da palavra 2. cor */
+.lembrar-senha a{
+    text-decoration: none;
+    color: #fff;
+
+}
+/*1. qnd passar o mouse, a barra aparece */
+.lembrar-senha a:hover{
+    text-decoration: underline;
+}
+/*1. largura da cai. 2. altura. 3. cor da caixa. 4. sem borda. 5.borda. 6.tamanho da letra. 7.cor. 8. intensidade da cor. 9. cor do fundo. 10. espaço do inicio da pag para a caixa. 11.  ele muda o cursor do mouse, vira uma mão  */
+.login{
+    width: 100%;
+    height: 50px;
+    background-color: #fff;
+    border: none;
+    border-radius: 40px;
+    font-size: 1em;
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    margin-top: 20px;
+    cursor: pointer; 
+}
+/*1. "hover" é qnd o mouse esta por cima. 2. cor do fundo. 3. tamanho da borda e cor da borda. 4. coloca uma animação no botão. */
+.login:hover{
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    color: #fff;
+    transition: 0.5s;
+}
+/* 1. muda o tamanho da letra. 2. deixa no centro.*/ 
+.registro{
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+/* 1. tira  barrinha da paralavra  2. intensidade da cor.*/ 
+.registro a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    
+}
+/* coloca a barra qnd o mouse passa por cima*/
+.registro a:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
